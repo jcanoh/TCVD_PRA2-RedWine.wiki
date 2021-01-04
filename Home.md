@@ -8,11 +8,14 @@ El Dataset va referido a la calidad del vino tinto que se puede encontrar en htt
 
 ## Miembros del Equipo
 José M Cano Hernández
+
 Javier López Calderón - https://github.com/jlcdev/TCVD_PAR2-RedWine
 
 ## Carpetas y Ficheros - Contenido
 La estructura de directorios y ficheros es:
 
 Carpeta dataSet - contiene el fichero CSV (winequality-red.csv) obtenido de la URL previamente mencionada.
+
 PDF contiene un documento con la respuesta a la práctica.
+
 src-R - contiene un fichero fuente de código en R (.rmd), así como el HTML que se obtiene del mismo.
