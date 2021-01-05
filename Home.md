@@ -9,7 +9,7 @@ El Dataset va referido a la calidad del vino tinto que se puede encontrar en htt
 ## Miembros del Equipo
 José M Cano Hernández
 
-Javier López Calderón - https://github.com/jlcdev/TCVD_PAR2-RedWine
+Javier López Calderón - https://github.com/jlcdev/TCVD_PRAC2-RedWine
 
 ## Carpetas y Ficheros - Contenido
 La estructura de directorios y ficheros es:
